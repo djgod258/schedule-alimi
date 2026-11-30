@@ -54,24 +54,6 @@
       "done_at": "2026-07-20T10:07:38.992416+09:00",
       "done_by": "local"
     },
-    "localpay_hwaseong:2026-08-01": {
-      "stages_sent": [
-        "eve",
-        "pre"
-      ],
-      "done": true,
-      "done_at": "2026-08-10T08:18:45.675343+09:00",
-      "done_by": "local"
-    },
-    "localpay_suwon:2026-08-01": {
-      "stages_sent": [
-        "eve",
-        "pre"
-      ],
-      "done": true,
-      "done_at": "2026-08-10T08:18:46.371087+09:00",
-      "done_by": "local"
-    },
     "remit_monthend:2026-08-03": {
       "stages_sent": [
         "morning"

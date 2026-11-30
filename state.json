@@ -343,9 +343,9 @@
         "eve",
         "pre"
       ],
-      "done": false,
-      "done_at": null,
-      "done_by": null
+      "done": true,
+      "done_at": "2026-12-01T08:54:32.140422+09:00",
+      "done_by": "local"
     },
     "remit_monthend:2026-12-01": {
       "stages_sent": [

@@ -329,6 +329,14 @@
       "done": true,
       "done_at": "2026-11-30T10:18:43.815065+09:00",
       "done_by": "local"
+    },
+    "localpay_hwaseong:2026-12-01": {
+      "stages_sent": [
+        "eve"
+      ],
+      "done": false,
+      "done_at": null,
+      "done_by": null
     }
   },
   "tg_last_update_id": 161380421

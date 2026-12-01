@@ -218,7 +218,9 @@ def show_popup(key: str, entry: dict) -> None:
         root.attributes("-topmost", True)
         root.resizable(False, False)
 
-        snooze_var = tk.StringVar(value=DEFAULT_SNOOZE_LABEL)
+        # master=root 필수: 생략하면 가장 먼저 뜬 팝업의 Tk에 묶여, 그 창을 닫은 뒤
+        # 다른 팝업은 버튼·X를 눌러도 snooze_var.get()에서 예외가 나 안 닫힌다.
+        snooze_var = tk.StringVar(master=root, value=DEFAULT_SNOOZE_LABEL)
 
         def finish(result: str):
             _release_slot(slot)

@@ -54,14 +54,6 @@
       "done_at": "2026-07-20T10:07:38.992416+09:00",
       "done_by": "local"
     },
-    "remit_monthend:2026-08-03": {
-      "stages_sent": [
-        "morning"
-      ],
-      "done": true,
-      "done_at": "2026-08-10T08:18:44.729463+09:00",
-      "done_by": "local"
-    },
     "komarketing:2026-08-05": {
       "stages_sent": [
         "morning"

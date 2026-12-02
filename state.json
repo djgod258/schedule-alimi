@@ -347,6 +347,14 @@
       "done": true,
       "done_at": "2026-12-01T14:44:17.261398+09:00",
       "done_by": "local"
+    },
+    "komarketing:2026-12-03": {
+      "stages_sent": [
+        "morning"
+      ],
+      "done": false,
+      "done_at": null,
+      "done_by": null
     }
   },
   "tg_last_update_id": 161380421

@@ -54,30 +54,6 @@
       "done_at": "2026-07-20T10:07:38.992416+09:00",
       "done_by": "local"
     },
-    "komarketing:2026-08-05": {
-      "stages_sent": [
-        "morning"
-      ],
-      "done": true,
-      "done_at": "2026-08-10T08:18:44.563489+09:00",
-      "done_by": "local"
-    },
-    "surcharge:2026-08-05": {
-      "stages_sent": [
-        "morning"
-      ],
-      "done": true,
-      "done_at": "2026-08-10T08:18:44.394759+09:00",
-      "done_by": "local"
-    },
-    "yongin:2026-08-05": {
-      "stages_sent": [
-        "morning"
-      ],
-      "done": true,
-      "done_at": "2026-08-10T08:18:44.240903+09:00",
-      "done_by": "local"
-    },
     "remit_day9:2026-08-07": {
       "stages_sent": [
         "morning"

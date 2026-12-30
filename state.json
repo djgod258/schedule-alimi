@@ -347,6 +347,14 @@
       "done": true,
       "done_at": "2026-12-15T08:32:04.438468+09:00",
       "done_by": "local"
+    },
+    "remit_monthend:2026-12-31": {
+      "stages_sent": [
+        "morning"
+      ],
+      "done": false,
+      "done_at": null,
+      "done_by": null
     }
   },
   "tg_last_update_id": 161380421
